@@ -1,3 +1,6 @@
+# DEPRECATED !!! [Will from now on maintained here](https://github.com/Fed-Stew/streamdown-rs)
+
+
 # Streamdown-rs 🦀
 
 [![Rust](https://img.shields.io/badge/rust-1.70%2B-orange.svg)](https://www.rust-lang.org/)
